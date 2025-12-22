@@ -1,18 +1,17 @@
-# Quartz v4
+# Pmpitto
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+*pronounced: pɪmp ɪtəʊ*
+Pmpitto is a portmanteau of two acronyms: PMP® (Project Management Professional) and ITTO (Inputs, Tools, Techniques, and Outputs).
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
-Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility and ease-of-use.
+I originally created this project to help me study for the CAPM® Exam.
+My goal was to have a more visual way to explore the 49 processes associated with predictive project management.
+Going forward, I hope to expand this tool to include even more content useful for studying for PMI Exams.
+Content for this project is gathered from freely and publically available guides on project management.
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## How it is built
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+Pmpitto is built using [Quartz](https://github.com/jackyzha0/quartz/tree/v4), an open-source project for publishing Markdown content as a static-site.
 
-## Sponsors
+## Disclaimer
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+This project is in no way associated with the Project Management Institute (PMI). PMP® and CAPM® are registered trademarks of PMI.
