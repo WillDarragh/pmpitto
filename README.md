@@ -1,7 +1,8 @@
 # Pmpitto
 
-*pronounced: pɪmp ɪtəʊ*
-Pmpitto is a portmanteau of two acronyms: PMP® (Project Management Professional) and ITTO (Inputs, Tools, Techniques, and Outputs).
+*pronounced: pɪmp ɪtəʊ*  
+
+Pmpitto is a portmanteau of two acronyms: PMP® (Project Management Professional) and ITTO (Inputs, Tools, Techniques, and Outputs).  
 
 I originally created this project to help me study for the CAPM® Exam.
 My goal was to have a more visual way to explore the 49 processes associated with predictive project management.
