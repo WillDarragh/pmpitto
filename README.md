@@ -13,6 +13,10 @@ Content for this project is gathered from freely and publically available guides
 
 Pmpitto is built using [Quartz](https://github.com/jackyzha0/quartz/tree/v4), an open-source project for publishing Markdown content as a static-site.
 
+## Thanks
+
+Thanks to RickOldenburger. His [Github repo](https://github.com/RickOldenburger/PMP-ITTO-program) was crucial to forming the initial body of content.
+
 ## Disclaimer
 
 This project is in no way associated with the Project Management Institute (PMI). PMP® and CAPM® are registered trademarks of PMI.

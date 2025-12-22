@@ -1,0 +1,12 @@
+#tt
+[[Collect Requirements]]
+[[Plan Quality Management]]
+[[Manage Quality]]
+[[Control Quality]]
+[[Plan Resource Management]]
+[[Plan Communications Management]]
+[[Monitor Communications]]
+[[Perform Qualitative Risk Analysis]]
+[[Identify Stakeholders]]
+[[Plan Stakeholder Engagement]]
+[[Monitor Stakeholder Engagement]]

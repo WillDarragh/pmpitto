@@ -1,0 +1,13 @@
+#tt
+[[Direct and Manage Project Work]]
+[[Sequence Activities]]
+[[Develop Schedule]]
+[[Control Schedule]]
+[[Estimate Costs]]
+[[Control Costs]]
+[[Estimate Activity Resources]]
+[[Manage Team]]
+[[Control Resources]]
+[[Manage Communications]]
+[[Monitor Communications]]
+[[Implement Risk Responses]]

@@ -1,0 +1,25 @@
+#process
+## Inputs
+[[Project Charter]]
+[[Business Documents]]
+[[Project Management Plan]]
+[[Project Documents]]
+[[Enterprise Environmental Factors]]
+[[Organizational Process Assets]]
+## Tools and Techniques
+[[Expert Judgment]]
+[[Data Gathering]]
+[[Data Analysis]]
+[[Source Selection Analysis]]
+[[Meetings]]
+## Outputs
+[[Procurement Management Plan]]
+[[Procurement Strategy]]
+[[Bid Documents]]
+[[Procurement Statement Of Work]]
+[[Source Selection Criteria]]
+[[Make-Or-Buy Decisions]]
+[[Independent Cost Estimates]]
+[[Change Requests]]
+[[Project Documents Updates]]
+[[Organizational Process Assets Updates]]

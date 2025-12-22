@@ -1,0 +1,30 @@
+#io
+#input
+#output
+## Input for
+[[Perform Integrated Change Control]]
+## Output for
+[[Direct and Manage Project Work]]
+[[Monitor and Control Project Work]]
+[[Validate Scope]]
+[[Control Scope]]
+[[Define Activities]]
+[[Develop Schedule]]
+[[Control Schedule]]
+[[Control Costs]]
+[[Manage Quality]]
+[[Control Quality]]
+[[Acquire Resources]]
+[[Develop Team]]
+[[Manage Team]]
+[[Control Resources]]
+[[Monitor Communications]]
+[[Plan Risk Responses]]
+[[Implement Risk Responses]]
+[[Monitor Risks]]
+[[Plan Procurement Management]]
+[[Conduct Procurements]]
+[[Control Procurements]]
+[[Identify Stakeholders]]
+[[Manage Stakeholder Engagement]]
+[[Monitor Stakeholder Engagement]]
