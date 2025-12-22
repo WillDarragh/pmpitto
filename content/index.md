@@ -1,4 +1,11 @@
-# Pmpitto
+---
+title: pmpitto
+aliases:
+  - Home
+  - pmpitto
+---
+
+# pmpitto
 
 *pronounced: pɪmp ɪtəʊ*  
 
