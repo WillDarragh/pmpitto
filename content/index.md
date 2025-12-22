@@ -20,9 +20,3 @@ Thanks to RickOldenburger. His [Github repo](https://github.com/RickOldenburger/
 ## Disclaimer
 
 This project is in no way associated with the Project Management Institute (PMI). PMP® and CAPM® are registered trademarks of PMI.
----
-title: Welcome to Quartz
----
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
